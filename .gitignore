@@ -4,3 +4,4 @@ build
 
 docusaurus.config.js
 package-lock.json
+config.bat
